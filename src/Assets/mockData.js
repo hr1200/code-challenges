@@ -6,7 +6,7 @@ const courts = [
     surface: 'Hard',
     numberOfCourts: 4,
     pricePerHour: 30,
-    rating: 4.5,
+    rating: 4.3,
     amenities: ['Lights', 'Pro Shop', 'Restrooms', 'Water Fountains'],
     imageUrl:
       'https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Ftennis-court&psig=AOvVaw3Llzz9A0bSk7pf24cF0QLr&ust=1757581740865000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCOjftKzszY8DFQAAAAAdAAAAABAE',
